@@ -182,100 +182,129 @@ export interface StudentProfile {
 }
 
 export const student: StudentProfile = {
-  fullName: "Pallavi Jaiswal",
-  displayName: "Pallavi Jaiswal",
-  brandName: "Pallavi",
-  initials: "PJ",
-  email: "jaiswalpallavi338@gmail.com",
-  phone: "+91 7054048404",
-  whatsappNumber: "917054048404",
-  college: "G.H. Raisoni University, Amravati",
+  fullName: "Vedika Mane",
+  displayName: "Vedika Mane",
+  brandName: "Vedika",
+  initials: "VM",
+  email: "vedikamane09@gmail.com",
+  phone: "+91 9604113441",
+  whatsappNumber: "919604113441",
+  college: "JD College of Engineering and Management, Nagpur",
   collegeShort: "",
   degree: "Bachelor of Technology",
   degreeShort: "B.Tech",
   branch: "",
-  academicYear: "Fourth Year",
-  division: "B",
-  educationWatermark: "04",
+  academicYear: "1st Year",
+  division: "C",
+  educationWatermark: "01",
 
-  // Replace these placeholder URLs with the student's actual social profile URLs.
-  socials: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/", icon: "Linkedin" },
-    { label: "Instagram", href: "https://www.instagram.com/", icon: "Instagram" },
-  ],
+  socials: [],
 
   hero: {
     eyebrow: "Welcome to my portfolio",
     greeting: "Hi, I'm",
-    nameFirst: "Pallavi",
-    nameHighlight: "Jaiswal",
+    nameFirst: "Vedika",
+    nameHighlight: "Mane",
     roles: [
+      "AI Mastery Learner",
+      "B.Tech Student",
       "Digital Marketing Enthusiast",
-      "Content Creator",
-      "Social Media Enthusiast",
-      "Creative Professional",
+      "Finance & Analytics Explorer",
+      "Creative Design Enthusiast",
     ],
     description:
-      "I'm Pallavi Jaiswal, a fourth-year B.Tech student at G.H. Raisoni University, Amravati. I'm passionate about digital marketing and social media content creation. I enjoy exploring creative ideas, developing marketing skills, and creating engaging digital experiences.",
+      "I'm Vedika Mane, a 1st Year B.Tech student (Division C) at JD College of Engineering and Management, Nagpur. I explore artificial intelligence, finance, analytics, technology, marketing, and creative design through continuous learning.",
     primaryCtaLabel: "Explore My Skills",
     secondaryCtaLabel: "Let's Connect",
-    codeTag: "< creating />",
+    codeTag: "< ai & beyond />",
     chipLabel: "B.TECH STUDENT",
     topCard: {
-      title: "Creative mindset",
-      subtitle: "Exploring digital trends daily",
-      icon: "Sparkles",
+      title: "AI Mastery",
+      subtitle: "Launchpad learning path",
+      icon: "Brain",
     },
     bottomCard: {
       title: "Focused on",
-      subtitle: "Marketing · Content Creation",
+      subtitle: "AI · Finance · Design · Media",
       icon: "Compass",
     },
   },
 
   about: {
     eyebrow: "A little about me",
-    headingLine1: "Creativity Meets",
-    headingHighlight: "Digital Innovation",
+    headingLine1: "Curiosity Across",
+    headingHighlight: "AI, Finance & Creativity",
     description:
-      "I'm currently pursuing my fourth year of B.Tech at G.H. Raisoni University, Amravati. I have a strong interest in digital marketing and social media content creation. I enjoy exploring digital trends, developing creative strategies, and continuously learning new skills.",
+      "I'm currently pursuing my 1st Year of B.Tech (Division C) at JD College of Engineering and Management, Nagpur. My interests bring together artificial intelligence, web development, data analytics, and ethical hacking with finance, business analytics, management consulting, digital marketing, media, creative design, and research.",
     educationKicker: "Where I am now",
     focusKicker: "What drives me",
-    focusTitle: "Digital Marketing & Content",
-    focusMain: "Creative Professional",
+    focusTitle: "AI, Finance & Creative Tech",
+    focusMain: "AI Mastery Launchpad",
     focusCopy:
-      "Exploring digital trends, creative strategies, and engaging social media content creation.",
-    quote: "Great digital experiences begin with curiosity, creativity, and clear storytelling.",
+      "Exploring artificial intelligence, finance, business analytics, digital marketing, creative design, media, and research across 22 areas of interest.",
+    quote:
+      "Curiosity across technology, finance, and creativity shapes how I learn and explore new ideas.",
   },
 
   skillsSection: {
-    eyebrow: "What I focus on",
+    eyebrow: "What I explore",
     headingStart: "Skills &",
     headingHighlight: "Interests.",
     description:
-      "Areas I actively explore across digital marketing and social media content creation.",
-    footnote: "Core areas of interest and learning — continuously growing with practice.",
+      "Areas of interest I explore across AI and technology, finance and consulting, creative design and media, and marketing, events, and research.",
+    footnote:
+      "Areas of interest and active learning — continuously growing with curiosity and practice.",
   },
 
   skills: [
     {
-      title: "Digital Marketing",
+      title: "AI, Tech & Analytics",
       accent: "violet",
-      icon: "Megaphone",
+      icon: "Brain",
       items: [
-        { label: "Digital Marketing", icon: "TrendingUp" },
-        { label: "Social Media Marketing", icon: "Share2" },
-        { label: "Digital Promotion", icon: "Sparkles" },
+        { label: "Artificial Intelligence", icon: "Brain" },
+        { label: "Prompt AI", icon: "Sparkles" },
+        { label: "Vibe Code with AI", icon: "Terminal" },
+        { label: "Web Development", icon: "Code2" },
+        { label: "Data Analytics with Python", icon: "Database" },
+        { label: "Ethical Hacking", icon: "ShieldCheck" },
       ],
     },
     {
-      title: "Content Creation",
+      title: "Finance, Business & Consulting",
       accent: "cyan",
-      icon: "Video",
+      icon: "TrendingUp",
       items: [
+        { label: "Stock Market and Finance", icon: "TrendingUp" },
+        { label: "Banking and Finance", icon: "Landmark" },
+        { label: "Investment Banking", icon: "Building2" },
+        { label: "Accounting and Taxation", icon: "Calculator" },
+        { label: "Business Analytics", icon: "BarChart3" },
+        { label: "Management Consulting", icon: "Briefcase" },
+      ],
+    },
+    {
+      title: "Creative, Media & Design",
+      accent: "blue",
+      icon: "Palette",
+      items: [
+        { label: "UI/UX Design", icon: "LayoutDashboard" },
+        { label: "VFX & Animation", icon: "Film" },
+        { label: "Photography", icon: "Camera" },
+        { label: "Illustrations and Doodling", icon: "PenTool" },
+        { label: "Fashion Design", icon: "Shirt" },
         { label: "Social Media Content Creation", icon: "Share2" },
-        { label: "Creative Content Ideas", icon: "Lightbulb" },
-        { label: "Digital Storytelling", icon: "PenLine" },
+      ],
+    },
+    {
+      title: "Marketing, Events & Research",
+      accent: "teal",
+      icon: "Megaphone",
+      items: [
+        { label: "Digital Marketing", icon: "Megaphone" },
+        { label: "Event Management", icon: "Calendar" },
+        { label: "Journalism", icon: "Newspaper" },
+        { label: "Research Design and Thesis", icon: "BookOpen" },
       ],
     },
   ],
@@ -300,25 +329,19 @@ export const student: StudentProfile = {
   certifications: [],
 
   launchpadsSection: {
-    eyebrow: "Continuous learning",
+    eyebrow: "Launchpad & Learning",
     headingStart: "My Learning",
-    headingHighlight: "Journey.",
+    headingHighlight: "Launchpad.",
     description:
-      "Focused launchpad programs supporting my growth in digital marketing and content creation.",
+      "Highlighting my focused launchpad path as I build a strong foundation in artificial intelligence.",
     footnote:
-      "Each program reflects a learning path I am exploring to strengthen my creative and marketing foundation.",
+      "Focused learning path supporting my curiosity across AI, technology, finance, and creative domains.",
   },
   launchpads: [
     {
-      title: "Digital Marketing Launchpad",
-      category: "Marketing",
-      icon: "Megaphone",
-      accent: "violet",
-    },
-    {
-      title: "Content Creation Launchpad",
-      category: "Media",
-      icon: "Video",
+      title: "AI Mastery",
+      category: "Featured Launchpad",
+      icon: "Brain",
       accent: "cyan",
     },
   ],
@@ -328,15 +351,15 @@ export const student: StudentProfile = {
     headingStart: "Growing with",
     headingHighlight: "every semester.",
     description:
-      "Bachelor of Technology (B.Tech) at G.H. Raisoni University, Amravati. Fourth Year, Division B, combining academic learning with a passion for digital marketing and creative content.",
+      "Bachelor of Technology (B.Tech) at JD College of Engineering and Management, Nagpur. 1st Year, Division C, combining academic foundations with broad interests across technology, finance, marketing, design, and research.",
   },
 
   contactSection: {
     eyebrow: "A message starts it",
-    headingStart: "Let's Connect & Create Something",
-    headingHighlight: "Amazing.",
+    headingStart: "Let's Connect & Explore",
+    headingHighlight: "Ideas.",
     description:
-      "Have an idea, a collaboration in mind, or want to talk about digital marketing and content creation? I'd love to hear from you.",
+      "Want to connect about AI, technology, finance, marketing, or creative collaborations? Feel free to reach out.",
     emailButtonLabel: "Email Me",
     whatsappButtonLabel: "WhatsApp",
     formStep: "01 / SAY HELLO",
@@ -346,21 +369,21 @@ export const student: StudentProfile = {
   },
 
   closing: {
-    highlight: "Creativity.",
-    rest: "Strategy. Growth.",
+    highlight: "Curiosity.",
+    rest: "Intelligence. Creativity.",
   },
 
   footer: {
-    tagline: "Crafted with creativity and continuous learning.",
+    tagline: "Driven by curiosity and continuous learning.",
   },
 
   seo: {
-    title: "Pallavi Jaiswal | Portfolio",
+    title: "Vedika Mane | Portfolio",
     description:
-      "Meet Pallavi Jaiswal, a Fourth Year B.Tech student at G.H. Raisoni University, Amravati passionate about digital marketing and social media content creation.",
-    ogTitle: "Pallavi Jaiswal | Portfolio",
+      "Meet Vedika Mane, a 1st Year B.Tech student (Division C) at JD College of Engineering and Management, Nagpur exploring AI Mastery, technology, finance, marketing, creative design, and research.",
+    ogTitle: "Vedika Mane | Portfolio",
     ogDescription:
-      "Fourth Year B.Tech student at G.H. Raisoni University, Amravati exploring digital marketing and social media content creation.",
+      "1st Year B.Tech student at JD College of Engineering and Management, Nagpur exploring AI Mastery, technology, finance, marketing, design, and research.",
   },
 };
 
